@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	srv := &PlayerServer{NewInMemoryPlayerStore()}
+	srv := NewPlayerServer(NewInMemoryPlayerStore())
 	log.Fatal(http.ListenAndServe(":8080", srv))
 }

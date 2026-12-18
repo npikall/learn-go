@@ -17,3 +17,11 @@ func (im *InMemoryPlayerStore) GetPlayerScore(name string) int {
 func (im *InMemoryPlayerStore) RecordWin(name string) {
 	im.store[name]++
 }
+
+func (im *InMemoryPlayerStore) GetLeagueTable() []Player {
+	var league []Player
+	for name, wins := range im.store {
+		league = append(league, Player{name, wins})
+	}
+	return league
+}
