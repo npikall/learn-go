@@ -19,6 +19,10 @@ type Post struct {
 	Tags              []string
 }
 
+func (p Post) SanitisedTitle() string {
+	return strings.ToLower(strings.ReplaceAll(p.Title, " ", "-"))
+}
+
 func NewPostsFromFS(fsys fs.FS) ([]Post, error) {
 	dir, err := fs.ReadDir(fsys, ".")
 	if err != nil {

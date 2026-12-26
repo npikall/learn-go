@@ -1,0 +1,4 @@
+github.com/approvals/go-approval-tests v1.17.0 h1:FUp4SBmSf8Dwq2lubyfjBLbX30SXTZSrFdN5irHUCIM=
+github.com/approvals/go-approval-tests v1.17.0/go.mod h1:3HKg6haD0Wg6p1SiA8/xHWg/xu4qnsB73ocJoo6zNy8=
+github.com/gomarkdown/markdown v0.0.0-20261226210230-f7f645aedc71 h1:E6PrULjkypdVE8PlFTziK4dETqZx1usEMAAMWN01W98=
+github.com/gomarkdown/markdown v0.0.0-20261226210230-f7f645aedc71/go.mod h1:y1k49yXXXS2Kifibe9TEOef1b8dMvgpCrSMq4iKd7D8=

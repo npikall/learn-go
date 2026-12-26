@@ -1,1 +1,3 @@
 **/*.svg
+**/*.received.*
+**/.approval_tests_temp/
